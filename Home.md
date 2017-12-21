@@ -14,20 +14,18 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
 
 <body link=blue vlink=purple class=xl82>
 
-<table border=0 cellpadding=0 cellspacing=0 width=4171 style='border-collapse:
- collapse;table-layout:fixed;width:3128pt'>
+<table border=0 cellpadding=0 cellspacing=0 width=4540 style='border-collapse:
+ collapse;table-layout:fixed;width:3405pt'>
  <col class=xl86 width=181 style='mso-width-source:userset;mso-width-alt:5802;
  width:136pt'>
- <col class=xl82 width=0 style='display:none;mso-width-source:userset;
- mso-width-alt:6741'>
  <col class=xl116 width=220 style='mso-width-source:userset;mso-width-alt:7040;
  width:165pt'>
  <col class=xl112 width=281 style='mso-width-source:userset;mso-width-alt:9002;
  width:211pt'>
- <col class=xl87 width=0 style='display:none;mso-width-source:userset;
- mso-width-alt:6272'>
- <col class=xl87 width=0 style='display:none;mso-width-source:userset;
- mso-width-alt:5546'>
+ <col class=xl87 width=196 style='mso-width-source:userset;mso-width-alt:6272;
+ width:147pt'>
+ <col class=xl87 width=173 style='mso-width-source:userset;mso-width-alt:5546;
+ width:130pt'>
  <col class=xl112 width=355 style='mso-width-source:userset;mso-width-alt:11349;
  width:266pt'>
  <col class=xl82 width=279 span=3 style='mso-width-source:userset;mso-width-alt:
@@ -79,11 +77,10 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  <tr class=xl109 height=23 style='height:17.0pt'>
   <td height=23 class=xl106 width=181 style='height:17.0pt;width:136pt'>Tier-1
   Category</td>
-  <td class=xl106 width=0 style='border-left:none'>官网产品名</td>
   <td class=xl113 width=220 style='border-left:none;width:165pt'>Alibaba Cloud</td>
   <td class=xl113 width=281 style='border-left:none;width:211pt'>AWS</td>
-  <td class=xl106 width=0 style='border-left:none'>Azure</td>
-  <td class=xl106 width=0 style='border-left:none'>GCP</td>
+  <td class=xl106 width=196 style='border-left:none;width:147pt'>Azure</td>
+  <td class=xl106 width=173 style='border-left:none;width:130pt'>GCP</td>
   <td class=xl117 width=355 style='border-left:none;width:266pt'>Azure</td>
   <td class=xl107 width=279 style='width:209pt'>&nbsp;</td>
   <td class=xl108 width=279 style='width:209pt'>&nbsp;</td>
@@ -112,9 +109,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl108 width=132 style='width:99pt'>&nbsp;</td>
  </tr>
  <tr height=19 style='mso-height-source:userset;height:14.25pt'>
-  <td rowspan=8 height=222 class=xl105 style='height:165.25pt;border-top:none'>Elastic
+  <td rowspan=8 height=222 class=xl104 style='height:165.25pt;border-top:none'>Elastic
   Computing</td>
-  <td class=xl105 style='border-top:none;border-left:none'>云服务器ECS</td>
   <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Elastic
   Compute Service</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Amazon
@@ -150,10 +146,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=65 style='height:49.0pt'>
-  <td height=65 class=xl105 style='height:49.0pt;border-top:none;border-left:
-  none'>弹性伸缩ESS</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Auto
-  Scaling</td>
+  <td height=65 class=xl114 width=220 style='height:49.0pt;border-top:none;
+  border-left:none;width:165pt'>Auto Scaling</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Auto
   Scaling</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -189,9 +183,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>弹性高性能计算 E-HPC</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>E-HPC</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>E-HPC</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>High
   Performance Computing</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -224,10 +217,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>容器服务ACS</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Container
-  Service</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Container Service</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Amazon
   EC2 Container Service (ECS)</td>
   <td class=xl102 style='border-top:none;border-left:none'>Container Service</td>
@@ -261,10 +252,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>容器镜像服务</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Container
-  Registry</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Container Registry</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Amazon
   EC2 Container Registry</td>
   <td class=xl102 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -298,9 +287,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>批量计算</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>BatchCompute</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>BatchCompute</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>AWS
   Batch</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -334,10 +322,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>函数计算</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Function
-  Compute</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Function Compute</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>AWS
   Lambda</td>
   <td class=xl101 style='border-top:none;border-left:none'>Functions</td>
@@ -370,10 +356,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>轻量应用服务器</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Simple
-  Application Server</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Simple Application Server</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>AWS
   Lightsail</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -407,8 +391,7 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td rowspan=15 height=343 class=xl105 style='height:254.0pt;border-top:none'>ApsaraDB</td>
-  <td class=xl105 style='border-top:none;border-left:none'>云数据库MySQL版</td>
+  <td rowspan=15 height=343 class=xl104 style='height:254.0pt;border-top:none'>ApsaraDB</td>
   <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>RDS
   for MySQL</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>RDS
@@ -444,10 +427,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>云数据库SQL Server版</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>RDS
-  for SQL Server</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>RDS for SQL Server</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>RDS
   for SQL Server</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -481,10 +462,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>云数据库PPAS版</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>RDS
-  for PPAS</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>RDS for PPAS</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>RDS
   for Oracle(partly)</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -517,10 +496,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>云数据库PostgreSQL版</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>RDS
-  for PostgreSQL</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>RDS for PostgreSQL</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>RDS
   for PostgreSQL</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -554,10 +531,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>云数据库HybridDB for MySQL</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>HybridDB
-  for MySQL</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>HybridDB for MySQL</td>
   <td rowspan=2 class=xl114 width=281 style='border-top:none;width:211pt'>Amazon
   Redshift</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -591,10 +566,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>云数据库HybridDB for PostgreSQL</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>HybridDB
-  for PostgreSQL</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>HybridDB for PostgreSQL</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl79>&nbsp;</td>
@@ -624,10 +597,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>云数据库MongoDB版</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>ApsaraDB
-  for MongoDB</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>ApsaraDB for MongoDB</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>MongoDB
   Atlas(AWS Marketplace)</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -661,10 +632,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>云数据库Memcache版</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>ApsaraDB
-  for Memcache</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>ApsaraDB for Memcache</td>
   <td rowspan=2 class=xl114 width=281 style='border-top:none;width:211pt'>Amazon
   ElastiCache</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -697,10 +666,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>云数据库Redis版</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>ApsaraDB
-  for Redis</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>ApsaraDB for Redis</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl118 width=355 style='border-top:none;border-left:none;width:266pt'>Azure
@@ -732,10 +699,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>表格存储OTS</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Table
-  Store</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Table Store</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Amazon
   DynamoDB</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -769,10 +734,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>云数据库Hbase版本</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>ApsaraDB
-  for Hbase</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>ApsaraDB for Hbase</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -803,8 +766,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
   <td class=xl81>&nbsp;</td>
  </tr>
- <tr height=0 style='display:none'>
-  <td class=xl105 style='border-top:none;border-left:none'>云数据库OceanBase</td>
+ <tr height=0 style='display:none;mso-height-source:userset;mso-height-alt:
+  340'>
   <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>OceanBase</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -837,10 +800,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>数据传输DTS</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Data
-  Transmission</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Data Transmission</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>AWS
   Database Migration Service</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -874,10 +835,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>数据管理DMS</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Data
-  Management</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Data Management</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>(AWS
   Marketplace)</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -911,10 +870,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=44 style='height:33.0pt'>
-  <td height=44 class=xl105 style='height:33.0pt;border-top:none;border-left:
-  none'>高性能时间序列数据库 HiTSDB</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>High-performance
-  Time Series DataBase</td>
+  <td height=44 class=xl114 width=220 style='height:33.0pt;border-top:none;
+  border-left:none;width:165pt'>High-performance Time Series DataBase</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>InfluxData
   (AWS Marketplace)</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -948,9 +905,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td rowspan=10 height=228 class=xl105 style='height:169.0pt;border-top:none'>Storage
+  <td rowspan=10 height=228 class=xl104 style='height:169.0pt;border-top:none'>Storage
   &amp; CDN</td>
-  <td class=xl105 style='border-top:none;border-left:none'>对象存储OSS</td>
   <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Object
   Storage Service</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Amazon
@@ -987,10 +943,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>块存储</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Block
-  Storage</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Block Storage</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Amazon
   Elastic Block Storage(EBS)</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -1024,10 +978,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>文件存储NAS</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Network
-  Attached Storage</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Network Attached Storage</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Amazon
   Elastic File System(EFS)</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -1061,10 +1013,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>归档存储OSS Archive</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>OSS
-  Archive</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>OSS Archive</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Amazon
   Glacier</td>
   <td class=xl101 style='border-top:none;border-left:none'>N/A</td>
@@ -1098,10 +1048,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>CDN</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Alibaba
-  Cloud&nbsp;CDN</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Alibaba Cloud&nbsp;CDN</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Amazon
   CloudFront</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -1135,10 +1083,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>PCDN</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>P2P
-  CDN</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>P2P CDN</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -1170,10 +1116,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr class=xl83 height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>云存储网关</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Cloud
-  Storage Gateway</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Cloud Storage Gateway</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>AWS
   Storage Gateway</td>
   <td class=xl101 style='border-top:none;border-left:none'>N/A</td>
@@ -1206,9 +1150,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr class=xl83 height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>闪电立方</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'><span
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'><span
   style='mso-spacerun:yes'> </span>Lightning Cube</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>AWS
   Snowball</td>
@@ -1242,10 +1185,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr class=xl83 height=21 style='height:16.0pt'>
-  <td height=21 class=xl105 style='height:16.0pt;border-top:none;border-left:
-  none'>混合云阵列</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Hybrid
-  Cloud Storage Array</td>
+  <td height=21 class=xl114 width=220 style='height:16.0pt;border-top:none;
+  border-left:none;width:165pt'>Hybrid Cloud Storage Array</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>StorSample</td>
   <td class=xl101 style='border-top:none;border-left:none'>N/A</td>
@@ -1277,10 +1218,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr class=xl85 height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>智能云相册</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Cloud
-  Photos</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Cloud Photos</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -1312,8 +1251,7 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=44 style='height:33.0pt'>
-  <td rowspan=9 height=249 class=xl105 style='height:185.0pt;border-top:none'>Networking</td>
-  <td class=xl105 style='border-top:none;border-left:none'>负载均衡SLB</td>
+  <td rowspan=9 height=249 class=xl104 style='height:185.0pt;border-top:none'>Networking</td>
   <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Server
   Load Balancer</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Elastic
@@ -1350,10 +1288,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>专有网络VPC</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Virtual
-  Private Cloud</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Virtual Private Cloud</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Amazon
   VPC</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -1387,10 +1323,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=44 style='height:33.0pt'>
-  <td height=44 class=xl105 style='height:33.0pt;border-top:none;border-left:
-  none'>高速通道</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Express
-  Connect</td>
+  <td height=44 class=xl114 width=220 style='height:33.0pt;border-top:none;
+  border-left:none;width:165pt'>Express Connect</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>AWS
   Direct Connect<br>
   VPC Peering</td>
@@ -1425,10 +1359,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>NAT网关</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>NAT
-  Gateway</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>NAT Gateway</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NAT
   Gateway</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -1461,10 +1393,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>弹性公网IP</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Elastic
-  IP</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Elastic IP</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Elastic
   IP</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -1498,10 +1428,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>VPN网关</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>VPN
-  Gateway</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>VPN Gateway</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>VPN
   Connection/AWS VPC Gateway</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -1535,10 +1463,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>共享带宽</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Shared
-  Bandwidth</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Shared Bandwidth</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -1570,10 +1496,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>共享流量包</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Shared
-  Data Package</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Shared Data Package</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -1605,10 +1529,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>全球加速</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Global
-  Acceleration</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Global Acceleration</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -1640,9 +1562,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=44 style='height:33.0pt'>
-  <td rowspan=8 height=264 class=xl105 style='height:198.0pt;border-top:none'>Monitoring
+  <td rowspan=8 height=264 class=xl104 style='height:198.0pt;border-top:none'>Monitoring
   &amp; Mgmt.</td>
-  <td class=xl105 style='border-top:none;border-left:none'>云监控</td>
   <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Cloud
   Monitor</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>AWS
@@ -1679,9 +1600,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=65 style='height:49.0pt'>
-  <td rowspan=2 height=109 class=xl105 style='height:82.0pt;border-top:none'>访问控制RAM</td>
-  <td rowspan=2 class=xl114 width=220 style='border-top:none;width:165pt'>Resource
-  Access Management(RAM)</td>
+  <td height=65 class=xl121 width=220 style='height:49.0pt;border-top:none;
+  border-left:none;width:165pt'>Resource Access Management(RAM)</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Identity
   and Access Mgmt(IAM)</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -1717,8 +1637,10 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=44 style='height:33.0pt'>
-  <td height=44 class=xl114 width=281 style='height:33.0pt;border-top:none;
-  border-left:none;width:211pt'>AWS Organizations</td>
+  <td height=44 class=xl122 width=220 style='height:33.0pt;border-left:none;
+  width:165pt'>&nbsp;</td>
+  <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>AWS
+  Organizations</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl118 width=355 style='border-top:none;border-left:none;width:266pt'>Azure
@@ -1751,7 +1673,6 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=0 style='display:none;mso-height-source:userset;mso-height-alt:
   920'>
-  <td class=xl105 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>&nbsp;</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>AWS<span
   style='mso-spacerun:yes'>  </span>Directory Service +<br>
@@ -1789,7 +1710,6 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=0 style='display:none;mso-height-source:userset;mso-height-alt:
   320'>
-  <td class=xl105 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>&nbsp;</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -1823,9 +1743,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=65 style='height:49.0pt'>
-  <td height=65 class=xl105 style='height:49.0pt;border-top:none;border-left:
-  none'>资源编排ROS</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Resource&nbsp;Orchestration(ROS)</td>
+  <td height=65 class=xl114 width=220 style='height:49.0pt;border-top:none;
+  border-left:none;width:165pt'>Resource&nbsp;Orchestration(ROS)</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>AWS
   CloudFormation</td>
   <td class=xl101 style='border-top:none;border-left:none'>ResourceManager</td>
@@ -1862,10 +1781,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>操作审计</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Action
-  Trail</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Action Trail</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>AWS
   CloudTrail</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -1898,10 +1815,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>密钥管理服务KMS</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Key
-  Management Service(KMS)</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Key Management Service(KMS)</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>AWS
   Key Management Service (KMS)</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -1935,9 +1850,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=44 style='height:33.0pt'>
-  <td rowspan=17 height=419 class=xl105 style='height:312.5pt;border-top:none'>Application
+  <td rowspan=17 height=419 class=xl104 style='height:312.5pt;border-top:none'>Application
   Service</td>
-  <td class=xl105 style='border-top:none;border-left:none'>日志服务Log</td>
   <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Log
   Service</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>AWS
@@ -1975,9 +1889,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>开放搜索</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>OpenSearch</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>OpenSearch</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Amaon
   CloudSearch</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -2011,10 +1924,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>性能测试PTS</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Performance
-  Testing</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Performance Testing</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -2046,10 +1957,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>邮件推送</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Direct
-  Mail</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Direct Mail</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Amazon
   Simple Email Service(SES)</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -2083,10 +1992,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>API网关</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>API
-  Gateway</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>API Gateway</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Amazon
   API Gateway</td>
   <td class=xl101 style='border-top:none;border-left:none'>Azure API
@@ -2121,10 +2028,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>智能对话分析服务SCA</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Smart
-  Conversation Analysis</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Smart Conversation Analysis</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>Luis</td>
   <td class=xl101 style='border-top:none;border-left:none'>API.AI</td>
@@ -2156,10 +2061,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=17 style='mso-height-source:userset;height:13.5pt'>
-  <td height=17 class=xl105 style='height:13.5pt;border-top:none;border-left:
-  none'>云效(RDC)</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>R&amp;D
-  Collaboration</td>
+  <td height=17 class=xl114 width=220 style='height:13.5pt;border-top:none;
+  border-left:none;width:165pt'>R&amp;D Collaboration</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>AWS
   CodeCommit; AWS CodeBuild; AWS CodeDeploy</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -2193,9 +2096,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>云AP</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>CloudAP</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>CloudAP</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -2227,9 +2129,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr class=xl83 height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>云桌面</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>CloudDesktop</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>CloudDesktop</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Amazon
   WorkSpaces</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -2262,10 +2163,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>云投屏</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Cloud
-  Display</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Cloud Display</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -2297,10 +2196,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>网络准入</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Network
-  Access Control</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Network Access Control</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -2332,10 +2229,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>云呼叫中心</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Cloud
-  Call Center</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Cloud Call Center</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Amazon
   Connect</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -2368,10 +2263,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>云客服</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>cloud
-  customer service system</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>cloud customer service system</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -2403,9 +2296,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=21 style='height:16.0pt'>
-  <td height=21 class=xl105 style='height:16.0pt;border-top:none;border-left:
-  none'>云小蜜</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>BeeBot</td>
+  <td height=21 class=xl114 width=220 style='height:16.0pt;border-top:none;
+  border-left:none;width:165pt'>BeeBot</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Amazon
   Lex</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -2439,9 +2331,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr class=xl81 height=21 style='height:16.0pt'>
-  <td height=21 class=xl105 style='height:16.0pt;border-top:none;border-left:
-  none'>CodePipeline</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>CodePipeline</td>
+  <td height=21 class=xl114 width=220 style='height:16.0pt;border-top:none;
+  border-left:none;width:165pt'>CodePipeline</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>AWS
   CodePipeline</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -2474,9 +2365,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr class=xl85 height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>码栈</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Codestore</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Codestore</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>AWS
   CodeStar</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -2509,10 +2399,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=40 style='mso-height-source:userset;height:30.0pt'>
-  <td height=40 class=xl105 style='height:30.0pt;border-top:none;border-left:
-  none'>消息服务MNS</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Message
-  Service</td>
+  <td height=40 class=xl114 width=220 style='height:30.0pt;border-top:none;
+  border-left:none;width:165pt'>Message Service</td>
   <td rowspan=2 class=xl114 width=281 style='border-top:none;width:211pt'>Amazon
   SQS+SNS</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -2548,8 +2436,7 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=40 style='mso-height-source:userset;height:30.0pt'>
-  <td rowspan=8 height=283 class=xl105 style='height:212.0pt;border-top:none'>Middleware</td>
-  <td class=xl105 style='border-top:none;border-left:none'>消息队列MQ</td>
+  <td rowspan=8 height=283 class=xl104 style='height:212.0pt;border-top:none'>Middleware</td>
   <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Message
   Queue</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -2581,10 +2468,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=44 style='height:33.0pt'>
-  <td height=44 class=xl105 style='height:33.0pt;border-top:none;border-left:
-  none'>企业级分布式应用服务EDAS</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Enterprise
-  Distributed Application Service</td>
+  <td height=44 class=xl114 width=220 style='height:33.0pt;border-top:none;
+  border-left:none;width:165pt'>Enterprise Distributed Application Service</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>AWS
   Elastic Beanstalk</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -2619,9 +2504,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=44 style='height:33.0pt'>
-  <td height=44 class=xl105 style='height:33.0pt;border-top:none;border-left:
-  none'>分布式关系型数据库DRDS</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'><span
+  <td height=44 class=xl114 width=220 style='height:33.0pt;border-top:none;
+  border-left:none;width:165pt'><span
   style='mso-spacerun:yes'> </span>Distributed Relational Database Service</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -2654,10 +2538,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=44 style='height:33.0pt'>
-  <td height=44 class=xl105 style='height:33.0pt;border-top:none;border-left:
-  none'>业务实时监控服务ARMS</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Application
-  Real-Time Monitoring Service</td>
+  <td height=44 class=xl114 width=220 style='height:33.0pt;border-top:none;
+  border-left:none;width:165pt'>Application Real-Time Monitoring Service</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>AWS
   X-Ray(partly)</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -2692,7 +2574,6 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=0 style='display:none;mso-height-source:userset;mso-height-alt:
   320'>
-  <td class=xl105 style='border-top:none;border-left:none'>云服务总线CSB</td>
   <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Cloud
   Service Bus</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
@@ -2726,10 +2607,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>全局事务服务GTS</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Global
-  Transaction Service</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Global Transaction Service</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -2761,10 +2640,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=44 style='height:33.0pt'>
-  <td height=44 class=xl105 style='height:33.0pt;border-top:none;border-left:
-  none'>数据库和应用迁移 ADAM</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Adavanced
-  Database &amp; Application Migration</td>
+  <td height=44 class=xl114 width=220 style='height:33.0pt;border-top:none;
+  border-left:none;width:165pt'>Adavanced Database &amp; Application Migration</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -2796,10 +2673,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=44 style='height:33.0pt'>
-  <td height=44 class=xl105 style='height:33.0pt;border-top:none;border-left:
-  none'>应用配置管理ACM</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Application
-  Configuration Management</td>
+  <td height=44 class=xl114 width=220 style='height:33.0pt;border-top:none;
+  border-left:none;width:165pt'>Application Configuration Management</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -2831,8 +2706,7 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none'>IoT</td>
-  <td class=xl105 style='border-top:none;border-left:none'>物联网套件IOT</td>
+  <td height=23 class=xl104 style='height:17.0pt;border-top:none'>IoT</td>
   <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Alibaba
   Cloud&nbsp;IoT</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>AWS
@@ -2868,9 +2742,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td rowspan=8 height=182 class=xl105 style='height:135.0pt;border-top:none'>Mobile
+  <td rowspan=8 height=182 class=xl104 style='height:135.0pt;border-top:none'>Mobile
   Services</td>
-  <td class=xl105 style='border-top:none;border-left:none'>移动域名解析HttpDNS</td>
   <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>HttpDNS</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -2903,10 +2776,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=44 style='height:33.0pt'>
-  <td height=44 class=xl105 style='height:33.0pt;border-top:none;border-left:
-  none'>移动数据分析</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Mobile
-  Analytics</td>
+  <td height=44 class=xl114 width=220 style='height:33.0pt;border-top:none;
+  border-left:none;width:165pt'>Mobile Analytics</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Mobile
   Analytics(now part of Amazon Pinpoint)</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -2940,10 +2811,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>移动推送</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Alibaba
-  Cloud Mobile Push</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Alibaba Cloud Mobile Push</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Amazon
   Pinpoint</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -2976,10 +2845,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>移动测试</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Mobile
-  Testing</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Mobile Testing</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>AWS
   Device Farm</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -3013,10 +2880,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>移动用户反馈</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Mobile
-  Feedback</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Mobile Feedback</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -3048,10 +2913,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>移动热修复</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Mobile
-  Hotfix</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Mobile Hotfix</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -3084,7 +2947,6 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=0 style='display:none;mso-height-source:userset;mso-height-alt:
   320'>
-  <td class=xl105 style='border-top:none;border-left:none'>移动加速</td>
   <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Mobile
   Accelerator</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
@@ -3118,10 +2980,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>&nbsp;</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Mobile
-  SDK</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Mobile SDK</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Mobile
   SDK</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -3155,9 +3015,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td rowspan=3 height=90 class=xl105 style='height:67.0pt;border-top:none'>Media
+  <td rowspan=3 height=90 class=xl104 style='height:67.0pt;border-top:none'>Media
   Services</td>
-  <td class=xl105 style='border-top:none;border-left:none'>视频直播</td>
   <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>ApsaraVideo
   for Live</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
@@ -3192,10 +3051,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>视频点播VOD</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>ApsaraVideo
-  for VOD</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>ApsaraVideo for VOD</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -3226,10 +3083,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=44 style='height:33.0pt'>
-  <td height=44 class=xl105 style='height:33.0pt;border-top:none;border-left:
-  none'>媒体转码MTS</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>ApsaraVideo
-  for Media Transcoding</td>
+  <td height=44 class=xl114 width=220 style='height:33.0pt;border-top:none;
+  border-left:none;width:165pt'>ApsaraVideo for Media Transcoding</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>AWS
   Elastic Transcoder</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -3261,8 +3116,7 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td rowspan=4 height=113 class=xl105 style='height:84.0pt;border-top:none'>Telecommunication</td>
-  <td class=xl105 style='border-top:none;border-left:none'>流量服务CDP</td>
+  <td rowspan=4 height=113 class=xl104 style='height:84.0pt;border-top:none'>Telecommunication</td>
   <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Cellular
   Data Package</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
@@ -3296,10 +3150,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>语音服务VMS</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Voice
-  Messaging Service</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Voice Messaging Service</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -3331,10 +3183,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>私密专线PLS</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Private
-  Line Service</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Private Line Service</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -3366,10 +3216,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=44 style='height:33.0pt'>
-  <td height=44 class=xl105 style='height:33.0pt;border-top:none;border-left:
-  none'>短信服务SMS</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Short
-  message Service</td>
+  <td height=44 class=xl114 width=220 style='height:33.0pt;border-top:none;
+  border-left:none;width:165pt'>Short message Service</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Amazon
   Simple Notification Service (SNS)<br>
   SMS function in Amazon Pinpoint</td>
@@ -3403,9 +3251,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td rowspan=16 height=393 class=xl105 style='height:291.0pt;border-top:none'>Security
+  <td rowspan=16 height=393 class=xl104 style='height:291.0pt;border-top:none'>Security
   Service</td>
-  <td class=xl105 style='border-top:none;border-left:none'>DDoS高防IP（网络安全）</td>
   <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Anti-DDoS</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>AWS
   Shield</td>
@@ -3440,9 +3287,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>游戏盾</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>gameshield</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>gameshield</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -3474,10 +3320,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>Web应用防火墙</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Web
-  Application Firewall</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Web Application Firewall</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>AWS
   WAF</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -3511,10 +3355,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>服务器安全(安骑士)Aegis</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Server
-  Guard</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Server Guard</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -3546,10 +3388,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>安全管家（安全服务）MSSP</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Managed
-  Security Service</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Managed Security Service</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -3581,10 +3421,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>CA证书服务（数据安全）</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Certificates
-  Service</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Certificates Service</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>AWS
   Certificate Manager<span style='mso-spacerun:yes'> </span></td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -3618,10 +3456,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>绿网（内容安全）lvwang</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Alibaba
-  Content Security Service</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Alibaba Content Security Service</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -3653,10 +3489,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>加密服务（数据安全）</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Data
-  Encryption Service</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Data Encryption Service</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>AWS
   CloudHSM</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -3690,10 +3524,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>移动安全</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Mobile
-  Security</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Mobile Security</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -3725,10 +3557,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>数据风控（业务安全）AFS</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Alibaba
-  Antifraud Service</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Alibaba Antifraud Service</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -3760,10 +3590,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=27 style='mso-height-source:userset;height:20.0pt'>
-  <td height=27 class=xl105 style='height:20.0pt;border-top:none;border-left:
-  none'>数据安全险（安全服务）</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Data
-  security insurance</td>
+  <td height=27 class=xl114 width=220 style='height:20.0pt;border-top:none;
+  border-left:none;width:165pt'>Data security insurance</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -3795,10 +3623,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=44 style='height:33.0pt'>
-  <td height=44 class=xl105 style='height:33.0pt;border-top:none;border-left:
-  none'>安全合作伙伴产品中心 SPPC</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Security
-  Partner's Product console</td>
+  <td height=44 class=xl114 width=220 style='height:33.0pt;border-top:none;
+  border-left:none;width:165pt'>Security Partner's Product console</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -3830,10 +3656,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>态势感知</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Situation
-  Awareness Service</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Situation Awareness Service</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Inspector</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -3866,10 +3690,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>先知（安全情报）</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Crowdsourced
-  Security Testing</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Crowdsourced Security Testing</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -3901,10 +3723,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>数据库审计</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>DB
-  Audit</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>DB Audit</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -3936,9 +3756,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>堡垒机</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>bastionhost</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>bastionhost</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -3970,9 +3789,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td rowspan=15 height=341 class=xl105 style='height:253.0pt;border-top:none'>Big
+  <td rowspan=15 height=341 class=xl104 style='height:253.0pt;border-top:none'>Big
   Data &amp; Analytics</td>
-  <td class=xl105 style='border-top:none;border-left:none'>推荐引擎</td>
   <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Recommendation
   Engine</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
@@ -4007,7 +3825,6 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=0 style='display:none;mso-height-source:userset;mso-height-alt:
   320'>
-  <td class=xl105 style='border-top:none;border-left:none'>公众趋势分析（专有云）</td>
   <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Public
   Recognition</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
@@ -4041,9 +3858,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>企业图谱E-profile</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'><span
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'><span
   style='mso-spacerun:yes'> </span>Enterprise Profile</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -4076,10 +3892,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>营销引擎Open Ad</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Open
-  Ad</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Open Ad</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -4111,9 +3925,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>DataV数据可视化</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>DataV</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>DataV</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -4145,10 +3958,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>Quick BI</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Quick
-  BI</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Quick BI</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Amazon
   QuickSight</td>
   <td class=xl101 style='border-top:none;border-left:none'>Power BI, Power BI
@@ -4182,8 +3993,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
   <td class=xl81>&nbsp;</td>
  </tr>
- <tr height=0 style='display:none'>
-  <td class=xl105 style='border-top:none;border-left:none'>&nbsp;</td>
+ <tr height=0 style='display:none;mso-height-source:userset;mso-height-alt:
+  340'>
   <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>&nbsp;</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -4217,10 +4028,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>画像分析</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Portrait
-  Analysis</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Portrait Analysis</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -4252,10 +4061,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>I+关系网络分析（专有云）</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Graph
-  Analytics</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Graph Analytics</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -4287,13 +4094,12 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>大数据开发套件Dataworks</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Dataworks</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Dataworks</td>
   <td rowspan=2 class=xl114 width=281 style='border-top:none;width:211pt'>AWS
   Glue</td>
-  <td class=xl105 style='border-top:none;border-left:none'>Data Factory</td>
-  <td class=xl105 style='border-top:none;border-left:none'>&nbsp;</td>
+  <td class=xl104 style='border-top:none;border-left:none'>Data Factory</td>
+  <td class=xl104 style='border-top:none;border-left:none'>&nbsp;</td>
   <td rowspan=2 class=xl118 width=355 style='border-top:none;width:266pt'>Data
   Factory<br>
   Data Category</td>
@@ -4324,12 +4130,10 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>数据集成</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Data
-  Integration</td>
-  <td class=xl105 style='border-top:none;border-left:none'>Data Factory</td>
-  <td class=xl105 style='border-top:none;border-left:none'>&nbsp;</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Data Integration</td>
+  <td class=xl104 style='border-top:none;border-left:none'>Data Factory</td>
+  <td class=xl104 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl79>&nbsp;</td>
   <td class=xl81>&nbsp;</td>
   <td class=xl81>&nbsp;</td>
@@ -4357,9 +4161,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=65 style='height:49.0pt'>
-  <td height=65 class=xl105 style='height:49.0pt;border-top:none;border-left:
-  none'>流计算</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>StreamCompute</td>
+  <td height=65 class=xl114 width=220 style='height:49.0pt;border-top:none;
+  border-left:none;width:165pt'>StreamCompute</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Amazon
   Kinesis Analytics</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -4395,9 +4198,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>分析型数据库</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>AnalyticDB</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>AnalyticDB</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Amazon
   Redshift</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -4431,9 +4233,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>E-MapReduce</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>E-MapReduce</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>E-MapReduce</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Amazon
   EMR</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -4467,9 +4268,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>Elasticsearch</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Elasticsearch</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Elasticsearch</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Elasticsearch
   Service</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -4503,8 +4303,7 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td rowspan=5 height=177 class=xl105 style='height:132.0pt;border-top:none'>AI</td>
-  <td class=xl105 style='border-top:none;border-left:none'>机器学习PAI</td>
+  <td rowspan=5 height=177 class=xl104 style='height:132.0pt;border-top:none'>AI</td>
   <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Machine
   Learning</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Amazon
@@ -4541,10 +4340,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=87 style='height:65.0pt'>
-  <td height=87 class=xl105 style='height:65.0pt;border-top:none;border-left:
-  none'>智能语音交互</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Intelligent
-  Speech Interaction</td>
+  <td height=87 class=xl114 width=220 style='height:65.0pt;border-top:none;
+  border-left:none;width:165pt'>Intelligent Speech Interaction</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Lex(Man-machine
   interactive)<br>
   Polly(speech synthesis)</td>
@@ -4583,10 +4380,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=21 style='height:16.0pt'>
-  <td height=21 class=xl105 style='height:16.0pt;border-top:none;border-left:
-  none'>人脸识别</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Face
-  Service</td>
+  <td height=21 class=xl114 width=220 style='height:16.0pt;border-top:none;
+  border-left:none;width:165pt'>Face Service</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Amazon
   Rekognition</td>
   <td class=xl101 style='border-top:none;border-left:none'>人脸识别（Facial
@@ -4621,10 +4416,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr class=xl81 height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>图像识别</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Image
-  Recognition</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Image Recognition</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Amazon
   Rekognition</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -4658,9 +4451,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl105 style='height:17.0pt;border-top:none;border-left:
-  none'>印刷文字识别OCR</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>OCR</td>
+  <td height=23 class=xl114 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>OCR</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Amazon
   Rekognition</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -4693,9 +4485,9 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
   <td class=xl81>&nbsp;</td>
  </tr>
- <tr height=0 style='display:none'>
-  <td class=xl105 style='border-top:none'>云虚拟主机</td>
-  <td class=xl105 style='border-top:none;border-left:none'>弹性Web托管</td>
+ <tr height=0 style='display:none;mso-height-source:userset;mso-height-alt:
+  340'>
+  <td class=xl104 style='border-top:none'>云虚拟主机</td>
   <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Elastic&nbsp;Web&nbsp;Hosting</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -4728,9 +4520,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td rowspan=3 height=89 class=xl105 style='border-bottom:.5pt solid #DDDDDD;
+  <td rowspan=3 height=89 class=xl104 style='border-bottom:.5pt solid #DDDDDD;
   height:66.0pt;border-top:none'>Domain &amp; Websites</td>
-  <td class=xl105 style='border-top:none;border-left:none'>云邮箱</td>
   <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Alibaba
   Mail</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Amazon
@@ -4766,10 +4557,8 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=43 style='mso-height-source:userset;height:32.0pt'>
-  <td height=43 class=xl105 style='height:32.0pt;border-top:none;border-left:
-  none'>云解析DNS</td>
-  <td class=xl114 width=220 style='border-top:none;border-left:none;width:165pt'>Alibaba
-  Cloud DNS</td>
+  <td height=43 class=xl114 width=220 style='height:32.0pt;border-top:none;
+  border-left:none;width:165pt'>Alibaba Cloud DNS</td>
   <td class=xl114 width=281 style='border-top:none;border-left:none;width:211pt'>Route
   53<span style='mso-spacerun:yes'> </span></td>
   <td class=xl101 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -4804,12 +4593,11 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
   <td class=xl81>&nbsp;</td>
  </tr>
  <tr height=23 style='height:17.0pt'>
-  <td height=23 class=xl103 style='height:17.0pt;border-top:none;border-left:
-  none'>域名</td>
-  <td class=xl115 width=220 style='border-top:none;border-left:none;width:165pt'>Domain</td>
+  <td height=23 class=xl115 width=220 style='height:17.0pt;border-top:none;
+  border-left:none;width:165pt'>Domain</td>
   <td class=xl115 width=281 style='border-top:none;border-left:none;width:211pt'>NA</td>
-  <td class=xl104 style='border-top:none;border-left:none'>&nbsp;</td>
-  <td class=xl104 style='border-top:none;border-left:none'>&nbsp;</td>
+  <td class=xl103 style='border-top:none;border-left:none'>&nbsp;</td>
+  <td class=xl103 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl120 width=355 style='border-top:none;border-left:none;width:266pt'>NA</td>
   <td class=xl79>&nbsp;</td>
   <td class=xl81>&nbsp;</td>
@@ -4839,7 +4627,6 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=23 style='height:17.0pt'>
   <td height=23 class=xl99 style='height:17.0pt'>&nbsp;</td>
-  <td class=xl100 style='border-left:none'>&nbsp;</td>
   <td class=xl110 width=220 style='border-left:none;width:165pt'>&nbsp;</td>
   <td class=xl110 width=281 style='border-left:none;width:211pt'>&nbsp;</td>
   <td class=xl100 style='border-left:none'>&nbsp;</td>
@@ -4873,7 +4660,6 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=23 style='height:17.0pt'>
   <td height=23 class=xl88 style='height:17.0pt;border-top:none'>&nbsp;</td>
-  <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl111 width=220 style='border-top:none;border-left:none;width:165pt'>&nbsp;</td>
   <td class=xl111 width=281 style='border-top:none;border-left:none;width:211pt'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -4907,7 +4693,6 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=23 style='height:17.0pt'>
   <td height=23 class=xl88 style='height:17.0pt;border-top:none'>&nbsp;</td>
-  <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl111 width=220 style='border-top:none;border-left:none;width:165pt'>&nbsp;</td>
   <td class=xl111 width=281 style='border-top:none;border-left:none;width:211pt'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -4941,7 +4726,6 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=23 style='height:17.0pt'>
   <td height=23 class=xl88 style='height:17.0pt;border-top:none'>&nbsp;</td>
-  <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl111 width=220 style='border-top:none;border-left:none;width:165pt'>&nbsp;</td>
   <td class=xl111 width=281 style='border-top:none;border-left:none;width:211pt'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -4975,7 +4759,6 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=23 style='height:17.0pt'>
   <td height=23 class=xl88 style='height:17.0pt;border-top:none'>&nbsp;</td>
-  <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl111 width=220 style='border-top:none;border-left:none;width:165pt'>&nbsp;</td>
   <td class=xl111 width=281 style='border-top:none;border-left:none;width:211pt'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -5009,7 +4792,6 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=23 style='height:17.0pt'>
   <td height=23 class=xl88 style='height:17.0pt;border-top:none'>&nbsp;</td>
-  <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl111 width=220 style='border-top:none;border-left:none;width:165pt'>&nbsp;</td>
   <td class=xl111 width=281 style='border-top:none;border-left:none;width:211pt'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -5043,8 +4825,7 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=24 style='height:18.0pt'>
   <td height=24 class=xl86 style='height:18.0pt'>&nbsp;</td>
-  <td class=xl78 style='border-top:none'>&nbsp;</td>
-  <td class=xl111 width=220 style='border-top:none;border-left:none;width:165pt'>&nbsp;</td>
+  <td class=xl111 width=220 style='border-top:none;width:165pt'>&nbsp;</td>
   <td class=xl111 width=281 style='border-top:none;border-left:none;width:211pt'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -5077,8 +4858,7 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=24 style='height:18.0pt'>
   <td height=24 class=xl86 style='height:18.0pt'>&nbsp;</td>
-  <td class=xl78 style='border-top:none'>&nbsp;</td>
-  <td class=xl111 width=220 style='border-top:none;border-left:none;width:165pt'>&nbsp;</td>
+  <td class=xl111 width=220 style='border-top:none;width:165pt'>&nbsp;</td>
   <td class=xl111 width=281 style='border-top:none;border-left:none;width:211pt'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -5111,8 +4891,7 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=24 style='height:18.0pt'>
   <td height=24 class=xl86 style='height:18.0pt'>&nbsp;</td>
-  <td class=xl78 style='border-top:none'>&nbsp;</td>
-  <td class=xl111 width=220 style='border-top:none;border-left:none;width:165pt'>&nbsp;</td>
+  <td class=xl111 width=220 style='border-top:none;width:165pt'>&nbsp;</td>
   <td class=xl111 width=281 style='border-top:none;border-left:none;width:211pt'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -5145,8 +4924,7 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=24 style='height:18.0pt'>
   <td height=24 class=xl86 style='height:18.0pt'>&nbsp;</td>
-  <td class=xl78 style='border-top:none'>&nbsp;</td>
-  <td class=xl111 width=220 style='border-top:none;border-left:none;width:165pt'>&nbsp;</td>
+  <td class=xl111 width=220 style='border-top:none;width:165pt'>&nbsp;</td>
   <td class=xl111 width=281 style='border-top:none;border-left:none;width:211pt'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -5179,8 +4957,7 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=24 style='height:18.0pt'>
   <td height=24 class=xl86 style='height:18.0pt'>&nbsp;</td>
-  <td class=xl78 style='border-top:none'>&nbsp;</td>
-  <td class=xl111 width=220 style='border-top:none;border-left:none;width:165pt'>&nbsp;</td>
+  <td class=xl111 width=220 style='border-top:none;width:165pt'>&nbsp;</td>
   <td class=xl111 width=281 style='border-top:none;border-left:none;width:211pt'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -5213,8 +4990,7 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=24 style='height:18.0pt'>
   <td height=24 class=xl86 style='height:18.0pt'>&nbsp;</td>
-  <td class=xl78 style='border-top:none'>&nbsp;</td>
-  <td class=xl111 width=220 style='border-top:none;border-left:none;width:165pt'>&nbsp;</td>
+  <td class=xl111 width=220 style='border-top:none;width:165pt'>&nbsp;</td>
   <td class=xl111 width=281 style='border-top:none;border-left:none;width:211pt'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -5247,8 +5023,7 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=24 style='height:18.0pt'>
   <td height=24 class=xl86 style='height:18.0pt'>&nbsp;</td>
-  <td class=xl78 style='border-top:none'>&nbsp;</td>
-  <td class=xl111 width=220 style='border-top:none;border-left:none;width:165pt'>&nbsp;</td>
+  <td class=xl111 width=220 style='border-top:none;width:165pt'>&nbsp;</td>
   <td class=xl111 width=281 style='border-top:none;border-left:none;width:211pt'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -5281,8 +5056,7 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=24 style='height:18.0pt'>
   <td height=24 class=xl86 style='height:18.0pt'>&nbsp;</td>
-  <td class=xl78 style='border-top:none'>&nbsp;</td>
-  <td class=xl111 width=220 style='border-top:none;border-left:none;width:165pt'>&nbsp;</td>
+  <td class=xl111 width=220 style='border-top:none;width:165pt'>&nbsp;</td>
   <td class=xl111 width=281 style='border-top:none;border-left:none;width:211pt'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -5315,8 +5089,7 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=24 style='height:18.0pt'>
   <td height=24 class=xl86 style='height:18.0pt'>&nbsp;</td>
-  <td class=xl78 style='border-top:none'>&nbsp;</td>
-  <td class=xl111 width=220 style='border-top:none;border-left:none;width:165pt'>&nbsp;</td>
+  <td class=xl111 width=220 style='border-top:none;width:165pt'>&nbsp;</td>
   <td class=xl111 width=281 style='border-top:none;border-left:none;width:211pt'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -5349,8 +5122,7 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=24 style='height:18.0pt'>
   <td height=24 class=xl86 style='height:18.0pt'>&nbsp;</td>
-  <td class=xl78 style='border-top:none'>&nbsp;</td>
-  <td class=xl111 width=220 style='border-top:none;border-left:none;width:165pt'>&nbsp;</td>
+  <td class=xl111 width=220 style='border-top:none;width:165pt'>&nbsp;</td>
   <td class=xl111 width=281 style='border-top:none;border-left:none;width:211pt'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -5383,8 +5155,7 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=24 style='height:18.0pt'>
   <td height=24 class=xl86 style='height:18.0pt'>&nbsp;</td>
-  <td class=xl78 style='border-top:none'>&nbsp;</td>
-  <td class=xl111 width=220 style='border-top:none;border-left:none;width:165pt'>&nbsp;</td>
+  <td class=xl111 width=220 style='border-top:none;width:165pt'>&nbsp;</td>
   <td class=xl111 width=281 style='border-top:none;border-left:none;width:211pt'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -5417,8 +5188,7 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=24 style='height:18.0pt'>
   <td height=24 class=xl86 style='height:18.0pt'>&nbsp;</td>
-  <td class=xl78 style='border-top:none'>&nbsp;</td>
-  <td class=xl111 width=220 style='border-top:none;border-left:none;width:165pt'>&nbsp;</td>
+  <td class=xl111 width=220 style='border-top:none;width:165pt'>&nbsp;</td>
   <td class=xl111 width=281 style='border-top:none;border-left:none;width:211pt'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -5451,8 +5221,7 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=24 style='height:18.0pt'>
   <td height=24 class=xl86 style='height:18.0pt'>&nbsp;</td>
-  <td class=xl78 style='border-top:none'>&nbsp;</td>
-  <td class=xl111 width=220 style='border-top:none;border-left:none;width:165pt'>&nbsp;</td>
+  <td class=xl111 width=220 style='border-top:none;width:165pt'>&nbsp;</td>
   <td class=xl111 width=281 style='border-top:none;border-left:none;width:211pt'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -5485,8 +5254,7 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=24 style='height:18.0pt'>
   <td height=24 class=xl86 style='height:18.0pt'>&nbsp;</td>
-  <td class=xl78 style='border-top:none'>&nbsp;</td>
-  <td class=xl111 width=220 style='border-top:none;border-left:none;width:165pt'>&nbsp;</td>
+  <td class=xl111 width=220 style='border-top:none;width:165pt'>&nbsp;</td>
   <td class=xl111 width=281 style='border-top:none;border-left:none;width:211pt'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -5519,8 +5287,7 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=24 style='height:18.0pt'>
   <td height=24 class=xl86 style='height:18.0pt'>&nbsp;</td>
-  <td class=xl78 style='border-top:none'>&nbsp;</td>
-  <td class=xl111 width=220 style='border-top:none;border-left:none;width:165pt'>&nbsp;</td>
+  <td class=xl111 width=220 style='border-top:none;width:165pt'>&nbsp;</td>
   <td class=xl111 width=281 style='border-top:none;border-left:none;width:211pt'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -5553,8 +5320,7 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=24 style='height:18.0pt'>
   <td height=24 class=xl86 style='height:18.0pt'>&nbsp;</td>
-  <td class=xl78 style='border-top:none'>&nbsp;</td>
-  <td class=xl111 width=220 style='border-top:none;border-left:none;width:165pt'>&nbsp;</td>
+  <td class=xl111 width=220 style='border-top:none;width:165pt'>&nbsp;</td>
   <td class=xl111 width=281 style='border-top:none;border-left:none;width:211pt'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -5587,8 +5353,7 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=24 style='height:18.0pt'>
   <td height=24 class=xl86 style='height:18.0pt'>&nbsp;</td>
-  <td class=xl78 style='border-top:none'>&nbsp;</td>
-  <td class=xl111 width=220 style='border-top:none;border-left:none;width:165pt'>&nbsp;</td>
+  <td class=xl111 width=220 style='border-top:none;width:165pt'>&nbsp;</td>
   <td class=xl111 width=281 style='border-top:none;border-left:none;width:211pt'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -5621,8 +5386,7 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=24 style='height:18.0pt'>
   <td height=24 class=xl86 style='height:18.0pt'>&nbsp;</td>
-  <td class=xl78 style='border-top:none'>&nbsp;</td>
-  <td class=xl111 width=220 style='border-top:none;border-left:none;width:165pt'>&nbsp;</td>
+  <td class=xl111 width=220 style='border-top:none;width:165pt'>&nbsp;</td>
   <td class=xl111 width=281 style='border-top:none;border-left:none;width:211pt'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -5655,8 +5419,7 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=24 style='height:18.0pt'>
   <td height=24 class=xl86 style='height:18.0pt'>&nbsp;</td>
-  <td class=xl78 style='border-top:none'>&nbsp;</td>
-  <td class=xl111 width=220 style='border-top:none;border-left:none;width:165pt'>&nbsp;</td>
+  <td class=xl111 width=220 style='border-top:none;width:165pt'>&nbsp;</td>
   <td class=xl111 width=281 style='border-top:none;border-left:none;width:211pt'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -5689,8 +5452,7 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=24 style='height:18.0pt'>
   <td height=24 class=xl86 style='height:18.0pt'>&nbsp;</td>
-  <td class=xl78 style='border-top:none'>&nbsp;</td>
-  <td class=xl111 width=220 style='border-top:none;border-left:none;width:165pt'>&nbsp;</td>
+  <td class=xl111 width=220 style='border-top:none;width:165pt'>&nbsp;</td>
   <td class=xl111 width=281 style='border-top:none;border-left:none;width:211pt'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -5723,8 +5485,7 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=24 style='height:18.0pt'>
   <td height=24 class=xl86 style='height:18.0pt'>&nbsp;</td>
-  <td class=xl78 style='border-top:none'>&nbsp;</td>
-  <td class=xl111 width=220 style='border-top:none;border-left:none;width:165pt'>&nbsp;</td>
+  <td class=xl111 width=220 style='border-top:none;width:165pt'>&nbsp;</td>
   <td class=xl111 width=281 style='border-top:none;border-left:none;width:211pt'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -5757,8 +5518,7 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=24 style='height:18.0pt'>
   <td height=24 class=xl86 style='height:18.0pt'>&nbsp;</td>
-  <td class=xl78 style='border-top:none'>&nbsp;</td>
-  <td class=xl111 width=220 style='border-top:none;border-left:none;width:165pt'>&nbsp;</td>
+  <td class=xl111 width=220 style='border-top:none;width:165pt'>&nbsp;</td>
   <td class=xl111 width=281 style='border-top:none;border-left:none;width:211pt'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -5791,8 +5551,7 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=24 style='height:18.0pt'>
   <td height=24 class=xl86 style='height:18.0pt'>&nbsp;</td>
-  <td class=xl78 style='border-top:none'>&nbsp;</td>
-  <td class=xl111 width=220 style='border-top:none;border-left:none;width:165pt'>&nbsp;</td>
+  <td class=xl111 width=220 style='border-top:none;width:165pt'>&nbsp;</td>
   <td class=xl111 width=281 style='border-top:none;border-left:none;width:211pt'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -5825,8 +5584,7 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=24 style='height:18.0pt'>
   <td height=24 class=xl86 style='height:18.0pt'>&nbsp;</td>
-  <td class=xl78 style='border-top:none'>&nbsp;</td>
-  <td class=xl111 width=220 style='border-top:none;border-left:none;width:165pt'>&nbsp;</td>
+  <td class=xl111 width=220 style='border-top:none;width:165pt'>&nbsp;</td>
   <td class=xl111 width=281 style='border-top:none;border-left:none;width:211pt'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -5859,8 +5617,7 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=24 style='height:18.0pt'>
   <td height=24 class=xl86 style='height:18.0pt'>&nbsp;</td>
-  <td class=xl78 style='border-top:none'>&nbsp;</td>
-  <td class=xl111 width=220 style='border-top:none;border-left:none;width:165pt'>&nbsp;</td>
+  <td class=xl111 width=220 style='border-top:none;width:165pt'>&nbsp;</td>
   <td class=xl111 width=281 style='border-top:none;border-left:none;width:211pt'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -5893,8 +5650,7 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=24 style='height:18.0pt'>
   <td height=24 class=xl86 style='height:18.0pt'>&nbsp;</td>
-  <td class=xl78 style='border-top:none'>&nbsp;</td>
-  <td class=xl111 width=220 style='border-top:none;border-left:none;width:165pt'>&nbsp;</td>
+  <td class=xl111 width=220 style='border-top:none;width:165pt'>&nbsp;</td>
   <td class=xl111 width=281 style='border-top:none;border-left:none;width:211pt'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -5927,8 +5683,7 @@ href="GitHub_Product%20Comparision%20Matrix.fld/filelist.xml">
  </tr>
  <tr height=24 style='height:18.0pt'>
   <td height=24 class=xl86 style='height:18.0pt'>&nbsp;</td>
-  <td class=xl78 style='border-top:none'>&nbsp;</td>
-  <td class=xl111 width=220 style='border-top:none;border-left:none;width:165pt'>&nbsp;</td>
+  <td class=xl111 width=220 style='border-top:none;width:165pt'>&nbsp;</td>
   <td class=xl111 width=281 style='border-top:none;border-left:none;width:211pt'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl78 style='border-top:none;border-left:none'>&nbsp;</td>
